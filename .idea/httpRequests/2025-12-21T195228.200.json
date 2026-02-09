@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1e115b7d-816b-4321-817d-3f854b8aeeb8",
+    "name": "abdoubmk",
+    "email": "timi@gmail.com",
+    "address": "achbou",
+    "dateOfBirth": "2003-10-04"
+  },
+  {
+    "id": "31323365-3435-3637-2d65-383962000000",
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "address": "123 Main St, Springfield",
+    "dateOfBirth": "1985-06-15"
+  },
+  {
+    "id": "31323365-3435-3637-2d65-383962360000",
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com",
+    "address": "456 Elm St, Shelbyville",
+    "dateOfBirth": "1990-09-23"
+  },
+  {
+    "id": "9fb94c32-a340-44e7-951e-9b92a702e1ae",
+    "name": "abdoubmk",
+    "email": "timi56@gmail.com",
+    "address": "achbou",
+    "dateOfBirth": "2003-10-04"
+  },
+  {
+    "id": "a114e5eb-c5e3-48e0-9dc8-bf4bfed701e3",
+    "name": "abd",
+    "email": "abd@gmail.com",
+    "address": "endaln",
+    "dateOfBirth": "2004-05-04"
+  }
+]

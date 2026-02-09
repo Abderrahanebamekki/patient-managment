@@ -1,0 +1,12 @@
+### GET request to example server
+GET https://localhost:8080/patients/
+
+###
+
+GRPC localhost:9090/BillingService/CreateBillingAccount
+
+{
+  "patientId": "12333",
+  "name" : "John Doe",
+  "email" : "john.doe@example.com"
+}

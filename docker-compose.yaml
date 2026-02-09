@@ -1,0 +1,41 @@
+version: '3.8'
+
+services:
+  db:
+    image: mysql:latest
+    container_name: patient-management-db
+    environment:
+      MYSQL_ROOT_PASSWORD: 1234
+      MYSQL_DATABASE: patman # <-- ADDED DATABASE NAME
+    ports:
+      - "3307:3306"
+    volumes:
+      - patient-data:/var/lib/mysql
+    networks:
+      - net
+
+  app:
+    image: app:latest
+    container_name: patient-management-app
+    ports:
+      - "8080:8080"
+    depends_on:
+      - db
+    networks:
+      - net
+
+  billing:
+    image: billing
+    container_name: billing-service-app
+    ports:
+      - "8081:8081"
+      - "9090:9090"
+    networks:
+      - net
+
+volumes:
+  patient-data:
+
+networks:
+  net:
+    driver: bridge

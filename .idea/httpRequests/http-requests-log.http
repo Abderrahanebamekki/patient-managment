@@ -1,0 +1,604 @@
+GET http://localhost:8080/api/v1/patients/billing
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-01-02T201422.500.json
+
+###
+
+GET http://localhost:8080/api/v1/patients/billing
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-12-21T203510.500.json
+
+###
+
+GET http://localhost:8080/api/v1/patients/
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-12-21T200025.200.json
+
+###
+
+DELETE http://localhost:8080/api/v1/patients/
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2025-12-21T195929.405.json
+
+###
+
+DELETE http://localhost:8080/api/v1/patients/billing
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2025-12-21T195916.404.json
+
+###
+
+DELETE http://localhost:8080/api/v1/patients/billing
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2025-12-21T195915.404.json
+
+###
+
+GET http://localhost:8080/api/v1/patients/billing
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-12-21T195841.404.json
+
+###
+
+GET http://localhost:8080/api/v1/patients/
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-12-21T195228.200.json
+
+###
+
+GET http://localhost:8080/api/v1/patients/billing
+Content-Type: application/json
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-12-21T195205.404.json
+
+###
+
+GET http://localhost:8080/api/v1/patients/billing
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-12-21T195129.404.json
+
+###
+
+POST http://localhost:8080/api/v1/patients/patient
+Content-Type: application/json
+Content-Length: 135
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "abd",
+  "email": "abd@gmail.com",
+  "address": "endaln",
+  "dateOfBirth": "2004-05-04",
+  "registeredDate": "2025-12-21"
+}
+
+<> 2025-12-21T195105.200.json
+
+###
+
+GET http://localhost:8081/api/
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-12-21T194648.200.txt
+
+###
+
+GET http://localhost:8081/api
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-12-21T194636.404.json
+
+###
+
+GET http://localhost:8080/api/v1/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-12-21T190625.404.json
+
+###
+
+GET http://localhost:8080/api/v1/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-12-21T190451.404.json
+
+###
+
+GET http://localhost:8080/api/v1/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-12-21T190121.404.json
+
+###
+
+GET http://localhost:8080/api/v1/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-12-21T190117.404.json
+
+###
+
+GET http://localhost:8080/api/v1/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-12-21T182830.404.json
+
+###
+
+GET http://localhost:8080/api/v1/patients/billing
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-12-21T182433.404.json
+
+###
+
+GET http://localhost:8080/api/v1/patients/billing
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-12-21T182030.404.json
+
+###
+
+GET http://localhost:8080/api/v1/patients/billing
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-12-21T124134.404.json
+
+###
+
+GET http://localhost:8080/api/v1/patients/billing
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-12-21T123924.404.json
+
+###
+
+GRPC localhost:9090/BillingService/CreateBillingAccountGRPC localhost:9090/BillingService/CreateBillingAccountPOST http://localhost:8080/api/v1/patients/patient
+Content-Type: application/json
+Content-Length: 143
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "abdoubmk",
+  "email": "timi56@gmail.com",
+  "address": "achbou",
+  "dateOfBirth": "2003-10-04",
+  "registeredDate": "2025-11-23"
+}
+
+<> 2025-12-08T102110.200.json
+
+###
+
+POST http://localhost:8080/api/v1/patients/patient
+Content-Type: application/json
+Content-Length: 140
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "abdoubmk",
+"email": "timi56@gmail.com",
+  "address": "jijel",
+  "dateOfBirth": "23-04-2023",
+  "registeredDate": "25-04-2023"
+}
+
+<> 2025-12-08T101959.500.json
+
+###
+
+POST http://localhost:8080/api/v1/patients/patient
+Content-Type: application/json
+Content-Length: 140
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "abdoubmk",
+"email": "timi56@gmail.com",
+  "address": "jijel",
+  "dateOfBirth": "23-04-2023",
+  "registeredDate": "25-04-2023"
+}
+
+<> 2025-12-08T101953.500.json
+
+###
+
+POST http://localhost:8080/api/v1/patients/patient
+Content-Type: application/json
+Content-Length: 140
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "abdoubmk",
+"email": "timi56@gmail.com",
+  "address": "jijel",
+  "dateOfBirth": "23-04-2023",
+  "registeredDate": "25-04-2023"
+}
+
+<> 2025-12-07T110956.500.json
+
+###
+
+POST http://localhost:8080/api/v1/patients/patient
+Content-Type: application/json
+Content-Length: 138
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "abdoubmk",
+"email": "timi@gmail.com",
+  "address": "jijel",
+  "dateOfBirth": "23-04-2023",
+  "registeredDate": "25-04-2023"
+}
+
+<> 2025-12-07T110940.500.json
+
+###
+
+POST http://localhost:8080/api/v1/patients/patient
+Content-Type: application/json
+Content-Length: 141
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "abdoubmk",
+  "email": "timi@gmail.com",
+  "address": "achbou",
+  "dateOfBirth": "2003-10-04",
+  "registeredDate": "2025-11-23"
+}
+
+<> 2025-12-04T183531.200.json
+
+###
+
+POST http://localhost:8080/api/v1/patients/patient
+Content-Type: application/json
+Content-Length: 138
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "abdoubmk",
+"email": "timi@gmail.com",
+  "address": "jijel",
+  "dateOfBirth": "23-04-2023",
+  "registeredDate": "25-04-2023"
+}
+
+<> 2025-12-04T183443.500.json
+
+###
+
+GET http://localhost:8080/api/v1/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-12-04T183219.404.json
+
+###
+
+GET http://localhost:8080/api/v1/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-12-04T183213.404.json
+
+###
+
+GET http://localhost:8080/api/v1/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-12-04T182051.404.json
+
+###
+
+GET http://localhost:8080/api/v1/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-12-04T182006.404.json
+
+###
+
+POST http://localhost:8080/api/v1/patients/patient
+Content-Type: application/json
+Content-Length: 127
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "abdoubmk",
+  "email": "",
+  "address": "achbou",
+  "dateOfBirth": "2003-10-04",
+  "registeredDate": "2025-11-23"
+}
+
+<> 2025-11-24T191555.400.json
+
+###
+
+POST http://localhost:8080/api/v1/patients/patient
+Content-Type: application/json
+Content-Length: 143
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "abdoubmk",
+  "email": "timi@example.com",
+  "address": "achbou",
+  "dateOfBirth": "2003-10-04",
+  "registeredDate": "2025-11-23"
+}
+
+<> 2025-11-24T183527.200.json
+
+###
+
+POST http://localhost:8080/api/v1/patients/patient
+Content-Type: application/json
+Content-Length: 147
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "abdoubmk",
+  "email": "john.doe@example.com",
+  "address": "achbou",
+  "dateOfBirth": "2003-10-04",
+  "registeredDate": "2025-11-23"
+}
+
+<> 2025-11-24T183506.500.json
+
+###
+
+POST http://localhost:8080/api/v1/patients/patient
+Content-Type: application/json
+Content-Length: 147
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "abdoubmk",
+  "email": "john.doe@example.com",
+  "address": "achbou",
+  "dateOfBirth": "2003-10-04",
+  "registeredDate": "2025-11-23"
+}
+
+<> 2025-11-24T182812.500.json
+
+###
+
+POST http://localhost:8080/api/v1/patients/patient
+Content-Type: application/json
+Content-Length: 141
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "abdoubmk",
+  "email": "timi@gmail.com",
+  "address": "achbou",
+  "dateOfBirth": "2003-10-04",
+  "registeredDate": "2025-11-23"
+}
+
+<> 2025-11-24T182645.500.json
+
+###
+
+POST http://localhost:8080/api/v1/patients/patient
+Content-Type: application/json
+Content-Length: 141
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "abdoubmk",
+  "email": "timi@gmail.com",
+  "address": "achbou",
+  "dateOfBirth": "2003-10-04",
+  "registeredDate": "2025-11-23"
+}
+
+<> 2025-11-24T182525.500.json
+
+###
+
+POST http://localhost:8080/api/v1/patients/patient
+Content-Type: application/json
+Content-Length: 93
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "",
+  "email": "",
+  "address": "",
+  "dateOfBirth": "",
+  "registeredDate": ""
+}
+
+<> 2025-11-24T182425.400.json
+
+###
+
+GET http://localhost:8080/api/v1/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-24T154725.404.json
+
+###
+
+GET http://localhost:8080/api/v1/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-24T154305.404.json
+
+###
+
+GET http://localhost:8080/api/v1/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-24T153930.404.json
+
+###
+
+GET http://localhost:8080/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-24T153754.404.json
+
+###
+
+GET http://localhost:8080/patients/
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-24T153609.404.json
+
+###
+
+GET http://localhost:8080/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-24T153601.500.json
+
+###
+
+GET http://localhost:8080/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-24T152738-1.200.json
+
+###
+
+GET http://localhost:8080/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-24T152738.200.json
+
+###
+
+GET http://localhost:8080/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-24T152735.200.json
+
+###
+
+GET http://localhost:8080/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-24T152547.200.json
+
+###
+
